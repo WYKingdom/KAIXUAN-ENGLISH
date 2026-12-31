@@ -1,0 +1,14 @@
+{
+  "name": "kaixuan-english",
+  "version": "1.0.0",
+  "private": true,
+  "description": "凯旋英语 · 高考英语作文批改与练习网站",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/grading-stability.test.js && node tests/model-providers.test.js && node tests/grade-style.test.mjs && node tests/usage-view.test.mjs && node tests/settings-store.test.mjs && node tests/credential-vault.test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

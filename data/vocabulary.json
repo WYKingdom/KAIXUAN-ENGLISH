@@ -1,0 +1,1730 @@
+[
+  {
+    "word": "ubiquitous",
+    "pos": "adj.",
+    "meaning": "无处不在的；普遍存在的",
+    "example": "Smartphones have become ubiquitous in our daily lives.",
+    "translation": "智能手机在我们的日常生活中已经无处不在。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "paramount",
+    "pos": "adj.",
+    "meaning": "至关重要的；最高的",
+    "example": "Safety is of paramount importance when organizing a school trip.",
+    "translation": "组织学校旅行时，安全至关重要。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "compelling",
+    "pos": "adj.",
+    "meaning": "引人入胜的；令人信服的",
+    "example": "The speaker presented a compelling argument for protecting wildlife.",
+    "translation": "演讲者提出了保护野生动物的有力论据。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "facilitate",
+    "pos": "v.",
+    "meaning": "促进；使便利",
+    "example": "Group work can facilitate communication among students.",
+    "translation": "小组合作可以促进学生之间的交流。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "alleviate",
+    "pos": "v.",
+    "meaning": "减轻；缓解",
+    "example": "Regular exercise helps alleviate stress.",
+    "translation": "经常锻炼有助于缓解压力。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "detrimental",
+    "pos": "adj.",
+    "meaning": "有害的；不利的",
+    "example": "Spending too much time online is detrimental to our health.",
+    "translation": "花太多时间上网对健康有害。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "indispensable",
+    "pos": "adj.",
+    "meaning": "不可或缺的",
+    "example": "Reading is indispensable to the development of critical thinking.",
+    "translation": "阅读对批判性思维的发展不可或缺。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "advocate",
+    "pos": "v. / n.",
+    "meaning": "提倡；拥护；倡导者",
+    "example": "Many experts advocate a balanced diet and regular exercise.",
+    "translation": "许多专家提倡均衡饮食和规律锻炼。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "endeavor",
+    "pos": "n. / v.",
+    "meaning": "努力；尽力",
+    "example": "We should endeavor to create a more inclusive campus.",
+    "translation": "我们应该努力营造一个更具包容性的校园。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "profound",
+    "pos": "adj.",
+    "meaning": "深刻的；深远的",
+    "example": "The experience had a profound influence on my future.",
+    "translation": "这段经历对我的未来产生了深远影响。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "intricate",
+    "pos": "adj.",
+    "meaning": "错综复杂的；精细的",
+    "example": "The intricate patterns on the paper-cutting amazed the visitors.",
+    "translation": "剪纸中精细的图案让参观者惊叹不已。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "cultivate",
+    "pos": "v.",
+    "meaning": "培养；陶冶",
+    "example": "Schools should cultivate students' ability to think independently.",
+    "translation": "学校应培养学生独立思考的能力。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "resilience",
+    "pos": "n.",
+    "meaning": "韧性；恢复力",
+    "example": "The story shows the resilience of ordinary people in hard times.",
+    "translation": "这个故事展现了普通人在艰难时期的韧性。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "sustainable",
+    "pos": "adj.",
+    "meaning": "可持续的",
+    "example": "We are committed to building a sustainable and greener city.",
+    "translation": "我们致力于建设一个可持续、更绿色的城市。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "inclusive",
+    "pos": "adj.",
+    "meaning": "包容的；包括在内的",
+    "example": "The library provides an inclusive space for every reader.",
+    "translation": "图书馆为每一位读者提供包容的空间。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "perspective",
+    "pos": "n.",
+    "meaning": "视角；观点",
+    "example": "Traveling allows us to see the world from a new perspective.",
+    "translation": "旅行让我们从新的视角看世界。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "consensus",
+    "pos": "n.",
+    "meaning": "共识；一致意见",
+    "example": "After a heated discussion, the class reached a consensus.",
+    "translation": "经过热烈讨论，全班达成了共识。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "inevitably",
+    "pos": "adv.",
+    "meaning": "不可避免地",
+    "example": "Technology will inevitably change the way we learn.",
+    "translation": "科技将不可避免地改变我们的学习方式。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "substantial",
+    "pos": "adj.",
+    "meaning": "大量的；实质性的",
+    "example": "The project has brought substantial benefits to the community.",
+    "translation": "该项目给社区带来了实质性的好处。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "remarkable",
+    "pos": "adj.",
+    "meaning": "非凡的；显著的",
+    "example": "She has made remarkable progress in spoken English.",
+    "translation": "她在英语口语方面取得了显著进步。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "foster",
+    "pos": "v.",
+    "meaning": "培养；促进",
+    "example": "Volunteering can foster a sense of responsibility.",
+    "translation": "志愿服务可以培养责任感。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "innovative",
+    "pos": "adj.",
+    "meaning": "创新的；新颖的",
+    "example": "The school launched an innovative recycling program.",
+    "translation": "学校启动了一项创新的回收项目。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "acknowledge",
+    "pos": "v.",
+    "meaning": "承认；致谢",
+    "example": "We should acknowledge our mistakes and learn from them.",
+    "translation": "我们应该承认错误并从中学习。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "allocate",
+    "pos": "v.",
+    "meaning": "分配；拨出",
+    "example": "The school allocated more time to physical education.",
+    "translation": "学校为体育课分配了更多时间。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "dilemma",
+    "pos": "n.",
+    "meaning": "两难境地",
+    "example": "Many teenagers face the dilemma between study and hobbies.",
+    "translation": "许多青少年面临学习与爱好之间的两难。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "integrate",
+    "pos": "v.",
+    "meaning": "整合；融入",
+    "example": "We can integrate traditional culture into modern design.",
+    "translation": "我们可以将传统文化融入现代设计。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "initiative",
+    "pos": "n.",
+    "meaning": "倡议；主动性",
+    "example": "He took the initiative to organize a charity sale.",
+    "translation": "他主动组织了一场义卖。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "conventional",
+    "pos": "adj.",
+    "meaning": "传统的；常规的",
+    "example": "The event challenged conventional ideas about art.",
+    "translation": "这次活动挑战了人们对艺术的传统看法。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "versatile",
+    "pos": "adj.",
+    "meaning": "多才多艺的；多用途的",
+    "example": "A versatile athlete can adapt to different sports.",
+    "translation": "多才多艺的运动员能适应不同的运动。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "magnificent",
+    "pos": "adj.",
+    "meaning": "壮丽的；宏伟的",
+    "example": "The Great Wall is a magnificent symbol of Chinese civilization.",
+    "translation": "长城是中华文明的宏伟象征。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "appreciate",
+    "pos": "v.",
+    "meaning": "感激；欣赏；理解",
+    "example": "I would appreciate it if you could reply at your earliest convenience.",
+    "translation": "如果您能尽早回复，我将不胜感激。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "cooperation",
+    "pos": "n.",
+    "meaning": "合作；协作",
+    "example": "Close cooperation between parents and teachers benefits students.",
+    "translation": "家长与老师的密切合作有益于学生。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "reputation",
+    "pos": "n.",
+    "meaning": "名誉；声望",
+    "example": "The university has a reputation for academic excellence.",
+    "translation": "这所大学以学术卓越闻名。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "optimistic",
+    "pos": "adj.",
+    "meaning": "乐观的",
+    "example": "We remain optimistic about the future of our planet.",
+    "translation": "我们对地球的未来保持乐观。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "challenge",
+    "pos": "n. / v.",
+    "meaning": "挑战；质疑",
+    "example": "Every challenge is an opportunity to grow.",
+    "translation": "每一次挑战都是成长的机会。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "contribute",
+    "pos": "v.",
+    "meaning": "贡献；促成",
+    "example": "Everyone can contribute to a cleaner environment.",
+    "translation": "每个人都能为更清洁的环境作贡献。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "emphasize",
+    "pos": "v.",
+    "meaning": "强调；重视",
+    "example": "The teacher emphasized the importance of daily reading.",
+    "translation": "老师强调了每日阅读的重要性。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "fortune",
+    "pos": "n.",
+    "meaning": "财富；运气",
+    "example": "Good health is more valuable than any fortune.",
+    "translation": "健康比任何财富都宝贵。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "harmony",
+    "pos": "n.",
+    "meaning": "和谐；融洽",
+    "example": "We should live in harmony with nature.",
+    "translation": "我们应与自然和谐相处。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "insight",
+    "pos": "n.",
+    "meaning": "洞察力；深刻见解",
+    "example": "The documentary offers insight into rural life in China.",
+    "translation": "这部纪录片让人深入了解中国的乡村生活。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "justify",
+    "pos": "v.",
+    "meaning": "证明……正当；为……辩护",
+    "example": "Nothing can justify wasting food.",
+    "translation": "没有任何理由可以为浪费食物开脱。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "keen",
+    "pos": "adj.",
+    "meaning": "热切的；敏锐的",
+    "example": "She is keen on learning traditional Chinese painting.",
+    "translation": "她热衷于学习中国国画。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "literacy",
+    "pos": "n.",
+    "meaning": "读写能力；素养",
+    "example": "Digital literacy is essential in the information age.",
+    "translation": "在信息时代，数字素养至关重要。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "mutual",
+    "pos": "adj.",
+    "meaning": "相互的；共同的",
+    "example": "Friendship is built on mutual trust and respect.",
+    "translation": "友谊建立在相互信任和尊重之上。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "nurture",
+    "pos": "v.",
+    "meaning": "培育；滋养",
+    "example": "Parents should nurture their children's curiosity.",
+    "translation": "父母应培养孩子的好奇心。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "overwhelming",
+    "pos": "adj.",
+    "meaning": "压倒性的；巨大的",
+    "example": "The support from the community was overwhelming.",
+    "translation": "来自社区的支持令人感动不已。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "pursue",
+    "pos": "v.",
+    "meaning": "追求；从事",
+    "example": "He decided to pursue a career in environmental science.",
+    "translation": "他决定从事环境科学方面的职业。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "reconcile",
+    "pos": "v.",
+    "meaning": "调和；使和解",
+    "example": "It is not easy to reconcile study with leisure.",
+    "translation": "要平衡学习与休闲并不容易。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "significant",
+    "pos": "adj.",
+    "meaning": "重要的；显著的",
+    "example": "The activity made a significant difference to the children.",
+    "translation": "这项活动给孩子们带来了显著的变化。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "thrive",
+    "pos": "v.",
+    "meaning": "茁壮成长；兴旺",
+    "example": "Children thrive in a supportive environment.",
+    "translation": "孩子们在支持性的环境中茁壮成长。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "ultimate",
+    "pos": "adj.",
+    "meaning": "最终的；根本的",
+    "example": "The ultimate goal of education is to develop the whole person.",
+    "translation": "教育的最终目标是培养完整的人。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "vital",
+    "pos": "adj.",
+    "meaning": "至关重要的；充满活力的",
+    "example": "Clean water is vital to public health.",
+    "translation": "清洁的水对公共健康至关重要。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "witness",
+    "pos": "v. / n.",
+    "meaning": "见证；目睹；目击者",
+    "example": "We have witnessed great changes in our hometown.",
+    "translation": "我们见证了家乡的巨大变化。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "yield",
+    "pos": "v. / n.",
+    "meaning": "产生；屈服；产量",
+    "example": "Hard work will eventually yield good results.",
+    "translation": "努力终将带来好结果。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "zeal",
+    "pos": "n.",
+    "meaning": "热情；热心",
+    "example": "She took part in the activity with great zeal.",
+    "translation": "她满怀热情地参加了这次活动。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "acquire",
+    "pos": "v.",
+    "meaning": "获得；习得",
+    "example": "Students can acquire practical skills through volunteering.",
+    "translation": "学生可以通过志愿服务获得实用技能。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "beneficial",
+    "pos": "adj.",
+    "meaning": "有益的",
+    "example": "Reading aloud is beneficial to language learning.",
+    "translation": "朗读对语言学习有益。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "comprehensive",
+    "pos": "adj.",
+    "meaning": "全面的；综合的",
+    "example": "The report gives a comprehensive analysis of the issue.",
+    "translation": "这份报告对该问题进行了全面分析。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "distinguish",
+    "pos": "v.",
+    "meaning": "区分；辨别；使杰出",
+    "example": "It is important to distinguish facts from opinions.",
+    "translation": "区分事实与观点很重要。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "efficient",
+    "pos": "adj.",
+    "meaning": "高效的；有能力的",
+    "example": "Public transport is an efficient way to reduce traffic.",
+    "translation": "公共交通是减少交通拥堵的有效方式。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "flexible",
+    "pos": "adj.",
+    "meaning": "灵活的；可变通的",
+    "example": "A flexible study plan helps us manage our time.",
+    "translation": "灵活的学习计划有助于我们管理时间。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "generate",
+    "pos": "v.",
+    "meaning": "产生；生成",
+    "example": "The solar panels generate clean electricity.",
+    "translation": "太阳能板产生清洁电力。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "highlight",
+    "pos": "v. / n.",
+    "meaning": "突出；强调；亮点",
+    "example": "The exhibition highlights the charm of traditional culture.",
+    "translation": "展览突出了传统文化的魅力。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "impressive",
+    "pos": "adj.",
+    "meaning": "给人深刻印象的；令人赞叹的",
+    "example": "Her performance on stage was truly impressive.",
+    "translation": "她在舞台上的表演确实令人赞叹。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "motivate",
+    "pos": "v.",
+    "meaning": "激励；激发",
+    "example": "Good teachers motivate students to explore.",
+    "translation": "好老师激励学生去探索。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "obstacle",
+    "pos": "n.",
+    "meaning": "障碍；阻碍",
+    "example": "Lack of confidence is a common obstacle for learners.",
+    "translation": "缺乏自信是学习者常见的障碍。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "priority",
+    "pos": "n.",
+    "meaning": "优先事项；优先权",
+    "example": "Health should be our top priority.",
+    "translation": "健康应是我们的首要任务。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "potential",
+    "pos": "n. / adj.",
+    "meaning": "潜力；潜在的",
+    "example": "Every student has the potential to succeed.",
+    "translation": "每个学生都有成功的潜力。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "responsibility",
+    "pos": "n.",
+    "meaning": "责任；职责",
+    "example": "Protecting the environment is our shared responsibility.",
+    "translation": "保护环境是我们共同的责任。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "transform",
+    "pos": "v.",
+    "meaning": "改变；转变",
+    "example": "The project transformed an empty lot into a garden.",
+    "translation": "这个项目把一块空地变成了花园。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "unique",
+    "pos": "adj.",
+    "meaning": "独特的；独一无二的",
+    "example": "Each culture has its own unique traditions.",
+    "translation": "每种文化都有自己独特的传统。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "valuable",
+    "pos": "adj.",
+    "meaning": "宝贵的；有价值的",
+    "example": "The trip gave us valuable experience.",
+    "translation": "这次旅行给我们带来了宝贵的经验。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "abundant",
+    "pos": "adj.",
+    "meaning": "丰富的；充裕的",
+    "example": "The region is abundant in natural resources, which contributes to its rapid development.",
+    "translation": "该地区自然资源丰富，这促进了它的快速发展。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "appealing",
+    "pos": "adj.",
+    "meaning": "有吸引力的；动人的",
+    "example": "The appealing scenery of the countryside attracts thousands of tourists every year.",
+    "translation": "乡村迷人的景色每年吸引成千上万的游客。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "capable",
+    "pos": "adj.",
+    "meaning": "有能力的；能够的",
+    "example": "With proper training, every student is capable of achieving remarkable progress.",
+    "translation": "通过适当的训练，每个学生都能取得显著的进步。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "crucial",
+    "pos": "adj.",
+    "meaning": "至关重要的；关键的",
+    "example": "It is crucial to maintain a positive attitude when facing difficulties.",
+    "translation": "面对困难时保持积极的态度至关重要。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "diligent",
+    "pos": "adj.",
+    "meaning": "勤奋的；用功的",
+    "example": "She is such a diligent student that she always finishes her homework ahead of time.",
+    "translation": "她是一个非常勤奋的学生，总是提前完成作业。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "elegant",
+    "pos": "adj.",
+    "meaning": "优雅的；精美的",
+    "example": "The hall was decorated in an elegant style for the graduation ceremony.",
+    "translation": "大厅以优雅的风格布置，用于毕业典礼。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "emotional",
+    "pos": "adj.",
+    "meaning": "情感的；感人的",
+    "example": "The film was so emotional that many audience members were moved to tears.",
+    "translation": "这部电影如此感人，以至于许多观众都感动得流下了眼泪。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "enthusiastic",
+    "pos": "adj.",
+    "meaning": "热情的；热心的",
+    "example": "The volunteers were enthusiastic about helping the elderly in the community.",
+    "translation": "志愿者们热心帮助社区里的老人。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "essential",
+    "pos": "adj.",
+    "meaning": "必不可少的；基本的",
+    "example": "Regular exercise is essential for keeping both physically and mentally healthy.",
+    "translation": "定期锻炼对于保持身心健康是必不可少的。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "genuine",
+    "pos": "adj.",
+    "meaning": "真诚的；真正的",
+    "example": "A genuine smile can shorten the distance between strangers.",
+    "translation": "真诚的微笑能拉近陌生人之间的距离。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "harmonious",
+    "pos": "adj.",
+    "meaning": "和谐的；融洽的",
+    "example": "Living in a harmonious environment helps students develop a healthy personality.",
+    "translation": "生活在和谐的环境中有助于学生培养健康的人格。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "inspiring",
+    "pos": "adj.",
+    "meaning": "鼓舞人心的",
+    "example": "The teacher told us an inspiring story about never giving up.",
+    "translation": "老师给我们讲了一个关于永不放弃的鼓舞人心的故事。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "meaningful",
+    "pos": "adj.",
+    "meaning": "有意义的",
+    "example": "Taking part in volunteer work is a meaningful way to spend the summer holiday.",
+    "translation": "参加志愿工作是一种有意义的度过暑假的方式。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "memorable",
+    "pos": "adj.",
+    "meaning": "难忘的",
+    "example": "The school trip to the museum was a memorable experience for all of us.",
+    "translation": "去博物馆的学校旅行对我们所有人来说都是一次难忘的经历。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "notable",
+    "pos": "adj.",
+    "meaning": "显著的；值得注意的",
+    "example": "The team has made notable progress in improving spoken English.",
+    "translation": "该团队在提高英语口语方面取得了显著进步。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "practical",
+    "pos": "adj.",
+    "meaning": "实用的；实际的",
+    "example": "The lecture offered practical advice on how to manage time efficiently.",
+    "translation": "这场讲座就如何高效管理时间提供了实用建议。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "precious",
+    "pos": "adj.",
+    "meaning": "珍贵的；宝贵的",
+    "example": "Time is precious, so we should make full use of every minute.",
+    "translation": "时间宝贵，因此我们应该充分利用每一分钟。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "responsible",
+    "pos": "adj.",
+    "meaning": "负责的；有责任心的",
+    "example": "As a responsible citizen, he always obeys traffic rules.",
+    "translation": "作为一名负责任的公民，他总是遵守交通规则。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "thoughtful",
+    "pos": "adj.",
+    "meaning": "体贴的；考虑周到的",
+    "example": "It was thoughtful of you to prepare such a warm welcome party for us.",
+    "translation": "你为我们准备如此温馨的欢迎会，真是考虑周到。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "worthwhile",
+    "pos": "adj.",
+    "meaning": "值得做的；有价值的",
+    "example": "I believe it is worthwhile to devote time to learning a foreign language.",
+    "translation": "我认为花时间学习一门外语是值得的。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "accessible",
+    "pos": "adj.",
+    "meaning": "易接近的；可获得的",
+    "example": "The new library makes knowledge more accessible to every student.",
+    "translation": "新图书馆让每个学生都更容易获取知识。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "advance",
+    "pos": "v.",
+    "meaning": "促进；前进",
+    "example": "Regular reading can advance our understanding of different cultures.",
+    "translation": "经常阅读能促进我们对不同文化的理解。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "apparent",
+    "pos": "adj.",
+    "meaning": "明显的；表面上的",
+    "example": "It is apparent that teamwork plays a key role in our success.",
+    "translation": "很明显，团队合作在我们的成功中起着关键作用。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "approach",
+    "pos": "n.",
+    "meaning": "方法；途径",
+    "example": "We should adopt a practical approach to solving this problem.",
+    "translation": "我们应该采取切实可行的方法来解决这个问题。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "arouse",
+    "pos": "v.",
+    "meaning": "唤起；激起",
+    "example": "The speech aroused students' interest in volunteering.",
+    "translation": "这场演讲激起了学生对志愿服务的兴趣。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "attain",
+    "pos": "v.",
+    "meaning": "达到；获得",
+    "example": "With determination, we can attain our goals step by step.",
+    "translation": "有决心，我们就能一步步实现目标。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "benefit",
+    "pos": "v.",
+    "meaning": "获益；有益于",
+    "example": "Students benefit greatly from taking part in social practice.",
+    "translation": "学生从参加社会实践中获益良多。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "boost",
+    "pos": "v.",
+    "meaning": "促进；提高",
+    "example": "Joining clubs can boost our confidence and communication skills.",
+    "translation": "参加社团能增强我们的自信和沟通能力。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "clarify",
+    "pos": "v.",
+    "meaning": "澄清；阐明",
+    "example": "I would like to clarify the schedule for next week's activity.",
+    "translation": "我想说明一下下周活动的安排。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "convey",
+    "pos": "v.",
+    "meaning": "传达；表达",
+    "example": "A simple thank-you note can convey our sincere gratitude.",
+    "translation": "一封简单的感谢信能表达我们真诚的感激。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "demonstrate",
+    "pos": "v.",
+    "meaning": "证明；展示",
+    "example": "The survey demonstrates that most students care about the environment.",
+    "translation": "调查表明大多数学生关心环境。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "enhance",
+    "pos": "v.",
+    "meaning": "提高；增强",
+    "example": "Reading English novels can enhance our language competence.",
+    "translation": "阅读英文小说能提高我们的语言能力。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "ensure",
+    "pos": "v.",
+    "meaning": "确保；保证",
+    "example": "Please arrive on time to ensure the meeting starts smoothly.",
+    "translation": "请准时到达，以确保会议顺利进行。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "illustrate",
+    "pos": "v.",
+    "meaning": "说明；阐明",
+    "example": "This example illustrates the importance of perseverance.",
+    "translation": "这个例子说明了坚持的重要性。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "profoundly",
+    "pos": "adv.",
+    "meaning": "深刻地；极大地",
+    "example": "The experience profoundly changed my understanding of teamwork.",
+    "translation": "这段经历深刻地改变了我对团队合作的理解。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "invaluable",
+    "pos": "adj.",
+    "meaning": "极宝贵的；无价的",
+    "example": "Volunteering gave me invaluable experience in communication.",
+    "translation": "志愿服务给了我宝贵的沟通经验。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "compensate",
+    "pos": "v.",
+    "meaning": "弥补；补偿",
+    "example": "Nothing can compensate for the loss of trust.",
+    "translation": "没有什么能弥补信任的缺失。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "confront",
+    "pos": "v.",
+    "meaning": "面对；正视",
+    "example": "We should confront difficulties with courage instead of escaping.",
+    "translation": "我们应该勇敢面对困难，而不是逃避。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "dedicate",
+    "pos": "v.",
+    "meaning": "奉献；致力于",
+    "example": "She dedicated herself to helping children in need.",
+    "translation": "她致力于帮助需要帮助的儿童。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "distinctive",
+    "pos": "adj.",
+    "meaning": "独特的；有特色的",
+    "example": "The festival has a distinctive local flavor.",
+    "translation": "这个节日有着独特的当地特色。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "embrace",
+    "pos": "v.",
+    "meaning": "欣然接受；拥抱",
+    "example": "We should embrace new ideas while respecting tradition.",
+    "translation": "我们应该在尊重传统的同时欣然接受新思想。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "endurance",
+    "pos": "n.",
+    "meaning": "忍耐力；持久力",
+    "example": "The long hike tested our endurance and willpower.",
+    "translation": "长途徒步考验了我们的耐力和意志力。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "exceed",
+    "pos": "v.",
+    "meaning": "超过；超出",
+    "example": "The results exceeded everyone's expectations.",
+    "translation": "结果超出了所有人的预期。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "fulfill",
+    "pos": "v.",
+    "meaning": "实现；履行",
+    "example": "Setting clear goals helps us fulfill our dreams.",
+    "translation": "设定明确的目标有助于我们实现梦想。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "inevitable",
+    "pos": "adj.",
+    "meaning": "不可避免的；必然的",
+    "example": "Mistakes are inevitable when we try something new.",
+    "translation": "当我们尝试新事物时，错误是不可避免的。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "inspire",
+    "pos": "v.",
+    "meaning": "激励；鼓舞",
+    "example": "Her story inspired me to keep going.",
+    "translation": "她的故事激励我继续前进。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "overcome",
+    "pos": "v.",
+    "meaning": "克服；战胜",
+    "example": "With patience and practice, he overcame his fear of speaking in public.",
+    "translation": "凭借耐心和练习，他克服了当众讲话的恐惧。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "rewarding",
+    "pos": "adj.",
+    "meaning": "有意义的；值得的",
+    "example": "Teaching children to read is a rewarding job.",
+    "translation": "教孩子阅读是一项有意义的工作。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "sincere",
+    "pos": "adj.",
+    "meaning": "真诚的；诚挚的",
+    "example": "Please accept my sincere gratitude for your help.",
+    "translation": "请接受我对你帮助的诚挚感谢。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "meticulous",
+    "pos": "adj.",
+    "meaning": "一丝不苟的；细致的",
+    "example": "She kept meticulous records of every experiment she conducted.",
+    "translation": "她对所做的每一项实验都做了细致的记录。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "proficient",
+    "pos": "adj.",
+    "meaning": "熟练的；精通的",
+    "example": "Years of practice made him proficient in public speaking.",
+    "translation": "多年的练习使他在公开演讲方面变得熟练。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "versatility",
+    "pos": "n.",
+    "meaning": "多才多艺；多功能性",
+    "example": "The versatility of this new app makes it popular among students.",
+    "translation": "这款新应用的多功能性使其在学生中很受欢迎。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "coherent",
+    "pos": "adj.",
+    "meaning": "连贯的；条理清晰的",
+    "example": "Your essay will score higher if your arguments are coherent.",
+    "translation": "如果你的论点条理清晰，你的作文会得更高的分。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "constructive",
+    "pos": "adj.",
+    "meaning": "建设性的；有助益的",
+    "example": "Please offer constructive suggestions instead of complaints.",
+    "translation": "请提出建设性的建议，而不是抱怨。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "diligently",
+    "pos": "adv.",
+    "meaning": "勤奋地；孜孜不倦地",
+    "example": "She worked diligently on her project and finished it ahead of time.",
+    "translation": "她孜孜不倦地做项目，并提前完成了。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "emerge",
+    "pos": "v.",
+    "meaning": "出现；显露",
+    "example": "New ideas often emerge from lively classroom discussions.",
+    "translation": "新的想法常常在热烈的课堂讨论中出现。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "impartial",
+    "pos": "adj.",
+    "meaning": "公正的；不偏不倚的",
+    "example": "A good judge should remain impartial when hearing both sides.",
+    "translation": "好的法官在听取双方意见时应保持公正。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "mobilize",
+    "pos": "v.",
+    "meaning": "动员；调动",
+    "example": "The club mobilized volunteers to clean up the local park.",
+    "translation": "该俱乐部动员志愿者清理当地公园。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "sophisticated",
+    "pos": "adj.",
+    "meaning": "精致复杂的；老练的",
+    "example": "The exhibition displayed sophisticated designs by young artists.",
+    "translation": "展览展出了年轻艺术家们精致复杂的设计。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "transparent",
+    "pos": "adj.",
+    "meaning": "透明的；公开坦诚的",
+    "example": "The school keeps a transparent record of how funds are used.",
+    "translation": "学校对资金的使用情况保持公开透明的记录。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "vibrant",
+    "pos": "adj.",
+    "meaning": "充满活力的；生机勃勃的",
+    "example": "The campus festival created a vibrant atmosphere for everyone.",
+    "translation": "校园文化节为每个人营造了生机勃勃的氛围。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "reap",
+    "pos": "v.",
+    "meaning": "收获；获得",
+    "example": "Those who persist in reading will reap lasting benefits.",
+    "translation": "坚持阅读的人将获得持久的益处。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "catalyst",
+    "pos": "n.",
+    "meaning": "催化剂；促进因素",
+    "example": "The competition served as a catalyst for creative thinking.",
+    "translation": "这次竞赛成为激发创造性思维的促进因素。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "enduring",
+    "pos": "adj.",
+    "meaning": "持久的；经久不衰的",
+    "example": "Their enduring friendship began in the first year of high school.",
+    "translation": "他们持久的友谊始于高中一年级。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "accelerate",
+    "pos": "v.",
+    "meaning": "加速；促进",
+    "example": "To accelerate the development of our city, the government has invested heavily in public transport.",
+    "translation": "为了加速我们城市的发展，政府已在公共交通上投入巨资。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "adhere",
+    "pos": "v.",
+    "meaning": "坚持；遵守",
+    "example": "We should adhere to the principle of honesty in all our dealings.",
+    "translation": "我们在所有交往中都应坚持诚信原则。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "assure",
+    "pos": "v.",
+    "meaning": "使确信；保证",
+    "example": "I assure you that everything will be ready before the deadline.",
+    "translation": "我向你保证，一切都会在截止日期前准备好。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "amplify",
+    "pos": "v.",
+    "meaning": "增强；放大",
+    "example": "The school should amplify students' awareness of environmental protection through various activities.",
+    "translation": "学校应通过多种活动增强学生的环保意识。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "appreciable",
+    "pos": "adj.",
+    "meaning": "明显的；可观的",
+    "example": "There has been an appreciable improvement in our school's canteen service.",
+    "translation": "我们学校食堂的服务有了明显改善。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "attentive",
+    "pos": "adj.",
+    "meaning": "专注的；体贴的",
+    "example": "The staff were attentive to every detail, making the event a great success.",
+    "translation": "工作人员对每个细节都很专注，使活动取得巨大成功。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "considerate",
+    "pos": "adj.",
+    "meaning": "体贴的；考虑周到的",
+    "example": "It was considerate of you to prepare such a warm welcome for the exchange students.",
+    "translation": "你为交换生准备如此热情的欢迎，真是考虑周到。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "cooperative",
+    "pos": "adj.",
+    "meaning": "合作的；配合的",
+    "example": "The students were cooperative and completed the group project efficiently.",
+    "translation": "学生们很配合，高效地完成了小组项目。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "eager",
+    "pos": "adj.",
+    "meaning": "渴望的；热切的",
+    "example": "We are eager to participate in the volunteer program this summer.",
+    "translation": "我们渴望参加今年夏天的志愿者项目。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "engaging",
+    "pos": "adj.",
+    "meaning": "引人入胜的；有趣的",
+    "example": "The lecturer gave an engaging talk on traditional Chinese culture.",
+    "translation": "讲师就中国传统文化做了一场引人入胜的讲座。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "fulfilling",
+    "pos": "adj.",
+    "meaning": "令人满足的；有成就感的",
+    "example": "Taking part in community service is a fulfilling experience for teenagers.",
+    "translation": "参与社区服务对青少年来说是一段令人满足的经历。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "genuinely",
+    "pos": "adv.",
+    "meaning": "真正地；真诚地",
+    "example": "I am genuinely grateful for the opportunity to study in your school.",
+    "translation": "我真心感谢能在贵校学习的机会。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "humble",
+    "pos": "adj.",
+    "meaning": "谦逊的；虚心的",
+    "example": "Despite his success, he remained humble and ready to learn from others.",
+    "translation": "尽管取得了成功，他仍保持谦逊，乐于向他人学习。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "insightful",
+    "pos": "adj.",
+    "meaning": "富有洞察力的；见解深刻的",
+    "example": "Her speech was insightful and left a deep impression on the audience.",
+    "translation": "她的演讲富有洞见，给听众留下深刻印象。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "passionate",
+    "pos": "adj.",
+    "meaning": "热情的；充满热爱的",
+    "example": "He is passionate about protecting wildlife and often organizes related activities.",
+    "translation": "他热衷于保护野生动物，并经常组织相关活动。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "fascinating",
+    "pos": "adj.",
+    "meaning": "迷人的；极有吸引力的",
+    "example": "The exhibition offers a fascinating glimpse into traditional Chinese culture.",
+    "translation": "这次展览让人得以一窥中国传统文化的迷人风采。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "picturesque",
+    "pos": "adj.",
+    "meaning": "风景如画的；优美的",
+    "example": "The small village is surrounded by picturesque mountains and clear streams.",
+    "translation": "这个小村庄被风景如画的群山和清澈的溪流环绕。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "participate",
+    "pos": "v.",
+    "meaning": "参加；参与",
+    "example": "Students are encouraged to participate actively in community service.",
+    "translation": "鼓励学生们积极参与社区服务。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "conduct",
+    "pos": "v.",
+    "meaning": "组织；实施；进行",
+    "example": "Our class will conduct a survey on students' reading habits.",
+    "translation": "我们班将对学生的阅读习惯进行调查。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "donate",
+    "pos": "v.",
+    "meaning": "捐赠；捐献",
+    "example": "Many volunteers donated books and clothes to the children in rural areas.",
+    "translation": "许多志愿者向农村地区的孩子们捐赠了书籍和衣物。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "accompany",
+    "pos": "v.",
+    "meaning": "陪伴；伴随",
+    "example": "I will accompany you to the library if you don't mind.",
+    "translation": "如果你不介意，我陪你去图书馆。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "enthusiasm",
+    "pos": "n.",
+    "meaning": "热情；热忱",
+    "example": "The students showed great enthusiasm for the volunteer program.",
+    "translation": "学生们对志愿者活动表现出极大的热情。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "opportunity",
+    "pos": "n.",
+    "meaning": "机会；时机",
+    "example": "This activity provides us with a valuable opportunity to learn teamwork.",
+    "translation": "这次活动为我们提供了学习团队合作的宝贵机会。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "talent",
+    "pos": "n.",
+    "meaning": "天赋；才能",
+    "example": "She has a natural talent for music and has won several prizes.",
+    "translation": "她在音乐方面有天赋，并已获得过几个奖项。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "landscape",
+    "pos": "n.",
+    "meaning": "风景；景色",
+    "example": "The train journey allows travellers to enjoy the beautiful landscape.",
+    "translation": "这趟火车旅行让旅客能够欣赏美丽的风景。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "recommend",
+    "pos": "v.",
+    "meaning": "推荐；建议",
+    "example": "I strongly recommend this book to anyone who is interested in history.",
+    "translation": "我强烈向任何对历史感兴趣的人推荐这本书。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "adversity",
+    "pos": "n.",
+    "meaning": "逆境；困境",
+    "example": "Facing adversity with courage is what truly shapes a person's character.",
+    "translation": "勇敢面对逆境才能真正塑造一个人的品格。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "aspiration",
+    "pos": "n.",
+    "meaning": "志向；渴望",
+    "example": "Her aspiration to become a doctor has driven her to study tirelessly.",
+    "translation": "她成为一名医生的志向驱使她不知疲倦地学习。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "collaborate",
+    "pos": "v.",
+    "meaning": "合作；协作",
+    "example": "We should collaborate closely to make the event a great success.",
+    "translation": "我们应紧密合作，使这次活动取得圆满成功。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "compassion",
+    "pos": "n.",
+    "meaning": "同情；关爱",
+    "example": "Showing compassion to those in need makes our community warmer.",
+    "translation": "对需要帮助的人给予关爱让我们的社区更温暖。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "gratitude",
+    "pos": "n.",
+    "meaning": "感激；感恩",
+    "example": "Words cannot express my gratitude for your timely support.",
+    "translation": "言语无法表达我对你及时支持的感激。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "immerse",
+    "pos": "v.",
+    "meaning": "使沉浸；使专心",
+    "example": "Immersed in the fascinating story, I forgot all about the time.",
+    "translation": "沉浸在引人入胜的故事中，我完全忘记了时间。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "inspiration",
+    "pos": "n.",
+    "meaning": "灵感；鼓舞",
+    "example": "Your speech was a great inspiration to everyone present.",
+    "translation": "你的演讲对在场的每个人都是极大的鼓舞。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "rejuvenate",
+    "pos": "v.",
+    "meaning": "使恢复活力",
+    "example": "A walk in the countryside can rejuvenate both body and mind.",
+    "translation": "在乡间散步能使身心恢复活力。",
+    "exam": "CET-6"
+  },
+  {
+    "word": "phenomenon",
+    "exam": "IELTS",
+    "pos": "n.",
+    "meaning": "现象",
+    "example": "The popularity of short videos is a social phenomenon.",
+    "translation": "短视频的流行是一种社会现象。"
+  },
+  {
+    "word": "considerable",
+    "exam": "IELTS",
+    "pos": "adj.",
+    "meaning": "相当大的；可观的",
+    "example": "The project required a considerable amount of time and effort.",
+    "translation": "这个项目需要投入相当多的时间和精力。"
+  },
+  {
+    "word": "evaluate",
+    "exam": "IELTS",
+    "pos": "v.",
+    "meaning": "评估；评价",
+    "example": "We should evaluate the results before making a decision.",
+    "translation": "我们应该在作决定前评估结果。"
+  },
+  {
+    "word": "hypothesis",
+    "exam": "TOEFL",
+    "pos": "n.",
+    "meaning": "假设",
+    "example": "The scientist tested her hypothesis with a series of experiments.",
+    "translation": "这位科学家通过一系列实验验证她的假设。"
+  },
+  {
+    "word": "analyze",
+    "exam": "TOEFL",
+    "pos": "v.",
+    "meaning": "分析",
+    "example": "Students should learn to analyze data rather than memorize facts.",
+    "translation": "学生应学会分析数据，而不是死记事实。"
+  },
+  {
+    "word": "undermine",
+    "exam": "TOEFL",
+    "pos": "v.",
+    "meaning": "削弱；损害",
+    "example": "Staying up late may undermine your concentration in class.",
+    "translation": "熬夜可能会削弱你上课时的注意力。"
+  },
+  {
+    "word": "resilient",
+    "exam": "TOEFL",
+    "pos": "adj.",
+    "meaning": "有韧性的；能恢复的",
+    "example": "Children are often more resilient than adults expect.",
+    "translation": "孩子往往比成年人想象的更有韧性。"
+  },
+  {
+    "word": "controversy",
+    "exam": "TOEFL",
+    "pos": "n.",
+    "meaning": "争议",
+    "example": "The proposal has caused considerable controversy among parents.",
+    "translation": "这项提议在家长中引起了很大争议。"
+  },
+  {
+    "word": "deteriorate",
+    "exam": "TOEFL",
+    "pos": "v.",
+    "meaning": "恶化；退化",
+    "example": "Air quality may deteriorate if we ignore environmental protection.",
+    "translation": "如果忽视环境保护，空气质量可能会恶化。"
+  },
+  {
+    "word": "fluctuate",
+    "exam": "TOEFL",
+    "pos": "v.",
+    "meaning": "波动；起伏",
+    "example": "Prices of fresh vegetables fluctuate with the seasons.",
+    "translation": "新鲜蔬菜的价格随季节波动。"
+  },
+  {
+    "word": "academic",
+    "exam": "IELTS",
+    "pos": "adj.",
+    "meaning": "学术的；学业的",
+    "example": "Good time management is essential for academic success.",
+    "translation": "良好的时间管理对学业成功至关重要。"
+  },
+  {
+    "word": "adapt",
+    "exam": "IELTS",
+    "pos": "v.",
+    "meaning": "适应；改编",
+    "example": "International students need time to adapt to a new culture.",
+    "translation": "留学生需要时间适应新文化。"
+  },
+  {
+    "word": "assess",
+    "exam": "IELTS",
+    "pos": "v.",
+    "meaning": "评估；评定",
+    "example": "Teachers assess students through both exams and projects.",
+    "translation": "教师通过考试和项目评估学生。"
+  },
+  {
+    "word": "decline",
+    "exam": "IELTS",
+    "pos": "v.",
+    "meaning": "下降；婉拒",
+    "example": "The number of plastic bags used has declined sharply.",
+    "translation": "塑料袋的使用数量已大幅下降。"
+  },
+  {
+    "word": "diverse",
+    "exam": "IELTS",
+    "pos": "adj.",
+    "meaning": "多样的",
+    "example": "Our school welcomes students from diverse backgrounds.",
+    "translation": "我们学校欢迎来自不同背景的学生。"
+  },
+  {
+    "word": "establish",
+    "exam": "IELTS",
+    "pos": "v.",
+    "meaning": "建立；确立",
+    "example": "The club was established to encourage reading.",
+    "translation": "这个社团是为鼓励阅读而建立的。"
+  },
+  {
+    "word": "impact",
+    "exam": "IELTS",
+    "pos": "n.",
+    "meaning": "影响；冲击",
+    "example": "Technology has a profound impact on the way we learn.",
+    "translation": "技术对我们的学习方式有深远影响。"
+  },
+  {
+    "word": "individual",
+    "exam": "IELTS",
+    "pos": "n.",
+    "meaning": "个人；个体",
+    "example": "Each individual can make a difference to the environment.",
+    "translation": "每个人都能为环境带来改变。"
+  },
+  {
+    "word": "maintain",
+    "exam": "IELTS",
+    "pos": "v.",
+    "meaning": "维持；保持",
+    "example": "It is important to maintain a healthy work-life balance.",
+    "translation": "保持健康的工作与生活平衡很重要。"
+  },
+  {
+    "word": "consume",
+    "exam": "IELTS",
+    "pos": "v.",
+    "meaning": "消耗；消费",
+    "example": "Urban households consume a large amount of energy.",
+    "translation": "城市家庭消耗大量能源。"
+  },
+  {
+    "word": "circumstance",
+    "exam": "IELTS",
+    "pos": "n.",
+    "meaning": "情况；环境",
+    "example": "Under no circumstances should we give up halfway.",
+    "translation": "在任何情况下我们都不应半途而废。"
+  },
+  {
+    "word": "evidence",
+    "exam": "IELTS",
+    "pos": "n.",
+    "meaning": "证据",
+    "example": "There is strong evidence that exercise improves mood.",
+    "translation": "有充分证据表明运动能改善情绪。"
+  },
+  {
+    "word": "trend",
+    "exam": "IELTS",
+    "pos": "n.",
+    "meaning": "趋势",
+    "example": "The trend toward online learning is likely to continue.",
+    "translation": "在线学习的趋势可能会继续。"
+  },
+  {
+    "word": "accumulate",
+    "exam": "TOEFL",
+    "pos": "v.",
+    "meaning": "积累；积聚",
+    "example": "Small daily efforts accumulate into remarkable progress.",
+    "translation": "每天的小努力会积累成显著进步。"
+  },
+  {
+    "word": "adequate",
+    "exam": "TOEFL",
+    "pos": "adj.",
+    "meaning": "足够的；适当的",
+    "example": "We need adequate sleep to stay focused in class.",
+    "translation": "我们需要充足睡眠才能上课专注。"
+  },
+  {
+    "word": "alter",
+    "exam": "TOEFL",
+    "pos": "v.",
+    "meaning": "改变；更改",
+    "example": "Small habits can alter the way we feel every day.",
+    "translation": "小习惯能改变我们每天的感受。"
+  },
+  {
+    "word": "anticipate",
+    "exam": "TOEFL",
+    "pos": "v.",
+    "meaning": "预料；期待",
+    "example": "We anticipate that more students will join the activity.",
+    "translation": "我们预计会有更多学生参加活动。"
+  },
+  {
+    "word": "assume",
+    "exam": "TOEFL",
+    "pos": "v.",
+    "meaning": "假定；认为",
+    "example": "We should not assume that everyone has the same experience.",
+    "translation": "我们不应假定每个人都有相同的经历。"
+  },
+  {
+    "word": "attribute",
+    "exam": "TOEFL",
+    "pos": "v.",
+    "meaning": "把……归因于",
+    "example": "She attributes her success to persistence and teamwork.",
+    "translation": "她把成功归因于坚持和团队合作。"
+  },
+  {
+    "word": "capacity",
+    "exam": "TOEFL",
+    "pos": "n.",
+    "meaning": "能力；容量",
+    "example": "The hall has a capacity of five hundred people.",
+    "translation": "大厅可容纳五百人。"
+  },
+  {
+    "word": "conserve",
+    "exam": "TOEFL",
+    "pos": "v.",
+    "meaning": "节约；保护",
+    "example": "Turning off unused lights helps conserve energy.",
+    "translation": "关闭不用的灯有助于节约能源。"
+  },
+  {
+    "word": "constitute",
+    "exam": "TOEFL",
+    "pos": "v.",
+    "meaning": "构成；组成",
+    "example": "Small actions constitute the foundation of lasting change.",
+    "translation": "小行动构成了持久改变的基础。"
+  },
+  {
+    "word": "contemporary",
+    "exam": "TOEFL",
+    "pos": "adj.",
+    "meaning": "当代的；同时代的",
+    "example": "The museum displays both classical and contemporary art.",
+    "translation": "博物馆展出古典和当代艺术。"
+  },
+  {
+    "word": "contradict",
+    "exam": "TOEFL",
+    "pos": "v.",
+    "meaning": "反驳；与……矛盾",
+    "example": "The new evidence contradicts the earlier assumption.",
+    "translation": "新证据与先前的假设相矛盾。"
+  },
+  {
+    "word": "convert",
+    "exam": "TOEFL",
+    "pos": "v.",
+    "meaning": "转变；转换",
+    "example": "The old factory was converted into a community library.",
+    "translation": "旧工厂被改造成社区图书馆。"
+  },
+  {
+    "word": "convince",
+    "exam": "TOEFL",
+    "pos": "v.",
+    "meaning": "说服；使信服",
+    "example": "She convinced her classmates to join the volunteer project.",
+    "translation": "她说服同学加入志愿项目。"
+  },
+  {
+    "word": "adaptable",
+    "exam": "TOEFL",
+    "pos": "adj.",
+    "meaning": "适应性强的",
+    "example": "Young people are usually adaptable to new environments.",
+    "translation": "年轻人通常能适应新环境。"
+  },
+  {
+    "word": "commend",
+    "exam": "CET-6",
+    "pos": "v.",
+    "meaning": "表扬；推荐",
+    "example": "I commend you for your excellent work.",
+    "translation": "我赞赏你出色的工作。"
+  },
+  {
+    "word": "accommodate",
+    "exam": "CET-6",
+    "pos": "v.",
+    "meaning": "容纳；为…提供住宿",
+    "example": "The hotel can accommodate up to 300 guests.",
+    "translation": "这家酒店最多可容纳300位客人。"
+  },
+  {
+    "word": "consultation",
+    "exam": "IELTS",
+    "pos": "n.",
+    "meaning": "咨询；磋商",
+    "example": "We will hold a consultation to discuss the plan.",
+    "translation": "我们将举行咨询会讨论该计划。"
+  },
+  {
+    "word": "sensible",
+    "exam": "IELTS",
+    "pos": "adj.",
+    "meaning": "明智的；合理的",
+    "example": "It is sensible to book tickets early.",
+    "translation": "提前订票是明智的。"
+  },
+  {
+    "word": "obligation",
+    "exam": "CET-6",
+    "pos": "n.",
+    "meaning": "义务；责任",
+    "example": "It is our obligation to protect the environment for future generations.",
+    "translation": "为子孙后代保护环境是我们的责任。"
+  },
+  {
+    "word": "sincerity",
+    "exam": "CET-6",
+    "pos": "n.",
+    "meaning": "真诚；诚意",
+    "example": "I hope my letter conveys the sincerity of my apology.",
+    "translation": "我希望我的信件能表达我道歉的诚意。"
+  },
+  {
+    "word": "hospitality",
+    "exam": "IELTS",
+    "pos": "n.",
+    "meaning": "好客；热情款待",
+    "example": "I would like to thank you for your warm hospitality during my stay.",
+    "translation": "感谢您在我逗留期间的热情款待。"
+  },
+  {
+    "word": "appreciation",
+    "exam": "IELTS",
+    "pos": "n.",
+    "meaning": "感激；欣赏",
+    "example": "I am writing to express my sincere appreciation for your help.",
+    "translation": "我写信是为了表达对您帮助的真诚感激。"
+  },
+  {
+    "word": "encounter",
+    "exam": "TOEFL",
+    "pos": "v.",
+    "meaning": "遭遇；遇到",
+    "example": "On our way to the museum, we encountered a sudden heavy rain.",
+    "translation": "在去博物馆的路上，我们遇到了突如其来的大雨。"
+  }
+]

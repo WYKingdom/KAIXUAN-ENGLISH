@@ -1,0 +1,232 @@
+[
+  {
+    "id": "quote-001",
+    "en": "The future belongs to those who believe in the beauty of their dreams.",
+    "zh": "未来属于那些相信梦想之美的人。",
+    "author": "Eleanor Roosevelt"
+  },
+  {
+    "id": "quote-002",
+    "en": "It always seems impossible until it's done.",
+    "zh": "在事情完成之前，它看起来总是不可能。",
+    "author": "Nelson Mandela"
+  },
+  {
+    "id": "quote-003",
+    "en": "The only way to do great work is to love what you do.",
+    "zh": "做出伟大工作的唯一方法，是热爱你所做的事。",
+    "author": "Steve Jobs"
+  },
+  {
+    "id": "quote-004",
+    "en": "Success is not final, failure is not fatal: it is the courage to continue that counts.",
+    "zh": "成功不是终点，失败也并非致命；重要的是继续前行的勇气。",
+    "author": "Winston Churchill"
+  },
+  {
+    "id": "quote-005",
+    "en": "Education is the most powerful weapon which you can use to change the world.",
+    "zh": "教育是你可以用来改变世界的最强大武器。",
+    "author": "Nelson Mandela"
+  },
+  {
+    "id": "quote-006",
+    "en": "The journey of a thousand miles begins with a single step.",
+    "zh": "千里之行，始于足下。",
+    "author": "Lao Tzu"
+  },
+  {
+    "id": "quote-007",
+    "en": "The best way to predict the future is to create it.",
+    "zh": "预测未来的最好方式，就是亲手创造未来。",
+    "author": "Peter Drucker"
+  },
+  {
+    "id": "quote-008",
+    "en": "You miss 100% of the shots you don't take.",
+    "zh": "你不出手，就百分之百不会命中。",
+    "author": "Wayne Gretzky"
+  },
+  {
+    "id": "quote-009",
+    "en": "Happiness depends upon ourselves.",
+    "zh": "幸福取决于我们自己。",
+    "author": "Aristotle"
+  },
+  {
+    "id": "quote-010",
+    "en": "We are what we repeatedly do. Excellence, then, is not an act, but a habit.",
+    "zh": "我们重复做什么，就会成为什么样的人。卓越不是一次行为，而是一种习惯。",
+    "author": "Will Durant"
+  },
+  {
+    "id": "quote-011",
+    "en": "Reading is to the mind what exercise is to the body.",
+    "zh": "阅读之于心灵，正如运动之于身体。",
+    "author": "Joseph Addison"
+  },
+  {
+    "id": "quote-012",
+    "en": "It is never too late to be what you might have been.",
+    "zh": "成为你本可以成为的人，永远都不晚。",
+    "author": "George Eliot"
+  },
+  {
+    "id": "quote-013",
+    "en": "The future depends on what you do today.",
+    "zh": "未来取决于你今天的行动。",
+    "author": "Mahatma Gandhi"
+  },
+  {
+    "id": "quote-014",
+    "en": "Great things are done by a series of small things brought together.",
+    "zh": "伟大的成就由一系列小事汇聚而成。",
+    "author": "Vincent van Gogh"
+  },
+  {
+    "id": "quote-015",
+    "en": "You are never too old to set another goal or to dream a new dream.",
+    "zh": "你永远不会太老，不能再设定目标或拥有新的梦想。",
+    "author": "C. S. Lewis"
+  },
+  {
+    "id": "quote-016",
+    "en": "The secret of getting ahead is getting started.",
+    "zh": "领先的秘诀就是开始行动。",
+    "author": "Mark Twain"
+  },
+  {
+    "id": "quote-017",
+    "en": "If you want to lift yourself up, lift up someone else.",
+    "zh": "如果你想提升自己，就去帮助别人提升。",
+    "author": "Booker T. Washington"
+  },
+  {
+    "id": "quote-018",
+    "en": "Not all those who wander are lost.",
+    "zh": "并非所有流浪者都迷失了方向。",
+    "author": "J. R. R. Tolkien"
+  },
+  {
+    "id": "quote-019",
+    "en": "The greatest glory in living lies not in never falling, but in rising every time we fall.",
+    "zh": "生命中最伟大的荣耀不在于永不跌倒，而在于每次跌倒后都能站起来。",
+    "author": "Nelson Mandela"
+  },
+  {
+    "id": "quote-020",
+    "en": "Believe you can and you're halfway there.",
+    "zh": "相信自己能做到，你就已经成功了一半。",
+    "author": "Theodore Roosevelt"
+  },
+  {
+    "id": "quote-021",
+    "en": "In the middle of difficulty lies opportunity.",
+    "zh": "困难之中蕴藏着机会。",
+    "author": "Albert Einstein"
+  },
+  {
+    "id": "quote-022",
+    "en": "Life is either a daring adventure or nothing at all.",
+    "zh": "生活要么是一场大胆的冒险，要么什么都不是。",
+    "author": "Helen Keller"
+  },
+  {
+    "id": "quote-023",
+    "en": "The power of imagination makes us infinite.",
+    "zh": "想象的力量让我们无限延伸。",
+    "author": "John Muir"
+  },
+  {
+    "id": "quote-024",
+    "en": "A room without books is like a body without a soul.",
+    "zh": "没有书的房间，就像没有灵魂的身体。",
+    "author": "Cicero"
+  },
+  {
+    "id": "quote-025",
+    "en": "To live is the rarest thing in the world. Most people exist, that is all.",
+    "zh": "真正地生活是世界上最罕见的事，大多数人只是存在而已。",
+    "author": "Oscar Wilde"
+  },
+  {
+    "id": "quote-026",
+    "en": "The more that you read, the more things you will know. The more that you learn, the more places you'll go.",
+    "zh": "你读得越多，知道的就越多；你学得越多，能去的地方就越多。",
+    "author": "Dr. Seuss"
+  },
+  {
+    "id": "quote-027",
+    "en": "If you want to go fast, go alone. If you want to go far, go together.",
+    "zh": "想走得快，就独自上路；想走得远，就结伴同行。",
+    "author": "African Proverb"
+  },
+  {
+    "id": "quote-028",
+    "en": "The purpose of education is to replace an empty mind with an open one.",
+    "zh": "教育的目的是用开放的头脑取代空洞的头脑。",
+    "author": "Malcolm Forbes"
+  },
+  {
+    "id": "quote-029",
+    "en": "The only impossible journey is the one you never begin.",
+    "zh": "唯一不可能的旅程，是你从未开始的那一段。",
+    "author": "Tony Robbins"
+  },
+  {
+    "id": "quote-030",
+    "en": "Do not go where the path may lead; go instead where there is no path and leave a trail.",
+    "zh": "不要走别人铺好的路；去没有路的地方，留下一道足迹。",
+    "author": "Ralph Waldo Emerson"
+  },
+  {
+    "en": "Nothing in life is to be feared, it is only to be understood.",
+    "zh": "生活中没有什么可怕的东西，只有需要理解的东西。",
+    "author": "Marie Curie"
+  },
+  {
+    "en": "The only thing we have to fear is fear itself.",
+    "zh": "我们唯一不得不恐惧的，就是恐惧本身。",
+    "author": "Franklin D. Roosevelt"
+  },
+  {
+    "en": "The unexamined life is not worth living.",
+    "zh": "未经审视的人生不值得过。",
+    "author": "Socrates"
+  },
+  {
+    "en": "However difficult life may seem, there is always something you can do and succeed at.",
+    "zh": "无论生活多么艰难，总有一些事情你能做并且能成功。",
+    "author": "Stephen Hawking"
+  },
+  {
+    "en": "If you tell the truth, you don't have to remember anything.",
+    "zh": "如果你说真话，就不必记住任何东西。",
+    "author": "Mark Twain"
+  },
+  {
+    "en": "A journey is best measured in friends, rather than miles.",
+    "zh": "旅行的意义最好以朋友来衡量，而不是里程。",
+    "author": "Tim Cahill"
+  },
+  {
+    "en": "No one can make you feel inferior without your consent.",
+    "zh": "没有你的同意，没有人能让你感到自卑。",
+    "author": "Eleanor Roosevelt"
+  },
+  {
+    "en": "The best way out is always through.",
+    "zh": "最好的出路永远是穿过去。",
+    "author": "Robert Frost"
+  },
+  {
+    "en": "Hope is the thing with feathers that perches in the soul.",
+    "zh": "希望是长着羽毛的东西，栖息在灵魂里。",
+    "author": "Emily Dickinson"
+  },
+  {
+    "en": "The wound is the place where the light enters you.",
+    "zh": "伤口正是光进入你内心的地方。",
+    "author": "Rumi"
+  }
+]

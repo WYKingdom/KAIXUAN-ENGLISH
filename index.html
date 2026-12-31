@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="blue">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="凯旋英语：高考英语作文 AI 批改、单句与分段练习、CET-6 高级词汇和有道词典查词。" />
+  <meta name="theme-color" content="#2456d9" />
+  <title>凯旋英语 · 高考英语作文批改与练习</title>
+  <link rel="icon" href="./assets/brand.png" type="image/png" />
+  <link rel="preload" href="./vendor/fonts/caveat-600.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="./vendor/fonts/great-vibes.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="./vendor/fonts/edu-sa-beginner.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="./assets/css/style.css" />
+  <script>
+    // 在首屏绘制前恢复主题与字号，避免刷新时闪色。数据只来自本机 localStorage。
+    (function () {
+      try {
+        var saved = JSON.parse(localStorage.getItem('kaixuan.settings.v1') || '{}');
+        if (saved.theme) document.documentElement.dataset.theme = saved.theme;
+        if (saved.fontSize) document.documentElement.style.setProperty('--font-scale', String(saved.fontSize / 100));
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#app">跳到主要内容</a>
+
+  <!-- 背景装饰：纯装饰元素，不参与交互 -->
+  <div class="page-decor" aria-hidden="true">
+    <div class="decor-orb decor-orb-a"></div>
+    <div class="decor-orb decor-orb-b"></div>
+    <div class="decor-grid"></div>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <!-- 左上角 Logo：凯旋英语 -->
+      <a class="brand" href="#/home" aria-label="凯旋英语首页">
+        <img class="brand-image" src="./assets/brand.png" alt="凯旋英语" width="300" height="64" />
+      </a>
+
+      <div class="header-right">
+        <div class="nav-search" id="navSearch" hidden>
+          <button type="button" class="nav-search-toggle" id="navSearchToggle" aria-label="打开查词搜索" aria-expanded="false">
+            <span data-icon="search"></span>
+          </button>
+          <form class="nav-search-form" id="navSearchForm" role="search">
+            <span class="nav-search-icon" data-icon="search"></span>
+            <label class="sr-only" for="navSearchInput">有道词典查词或汉英翻译</label>
+            <input id="navSearchInput" type="search" autocomplete="off" spellcheck="false" placeholder="有道查词 / 汉英翻译" maxlength="80" />
+            <select id="navSearchMode" class="nav-search-mode" aria-label="本次查词词典模式">
+              <option value="bilingual">英汉</option>
+              <option value="english">英英</option>
+            </select>
+            <button type="submit" class="nav-search-submit" aria-label="查询">查</button>
+          </form>
+          <button type="button" class="nav-search-close" id="navSearchClose" aria-label="关闭查词"><span data-icon="x"></span></button>
+          <div class="nav-search-panel" id="navSearchPanel" hidden></div>
+        </div>
+        <a class="mode-badge is-demo" id="modeBadge" href="#/settings" title="查看 AI 配置">
+          <span class="mode-dot"></span><span id="modeBadgeText">演示模式</span>
+        </a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="打开导航菜单">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="site-nav" id="siteNav" aria-label="主导航">
+          <span class="nav-slider" id="navSlider" aria-hidden="true"></span>
+          <a href="#/home" data-nav="home"><span class="nav-ico" data-icon="home"></span>主页</a>
+          <a href="#/grade" data-nav="grade"><span class="nav-ico" data-icon="pen"></span>作文批改</a>
+          <a href="#/practice" data-nav="practice"><span class="nav-ico" data-icon="book"></span>作文练习</a>
+          <a href="#/settings" data-nav="settings"><span class="nav-ico" data-icon="settings"></span>设置</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="app" class="container" tabindex="-1">
+    <div class="boot-loading" aria-live="polite">
+      <span class="spinner"></span>
+      <p>正在打开凯旋英语…</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="footer-brand">凯旋英语 · KAIXUAN ENGLISH</span>
+      <span class="footer-note">为每一次落笔，准备一场凯旋。</span>
+    </div>
+  </footer>
+
+  <!-- 背景音乐迷你播放器（上传音乐后显示） -->
+  <div class="mini-player" id="miniPlayer" hidden>
+    <button type="button" class="mini-skip" id="miniPrev" aria-label="上一首" data-icon="chevronLeft"></button>
+    <button type="button" class="mini-play" id="miniPlay" aria-label="播放或暂停背景音乐" data-icon="play"></button>
+    <div class="mini-info">
+      <strong id="miniTrack">背景音乐</strong>
+      <span class="mini-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <span class="mini-count" id="miniCount"></span>
+    </div>
+    <button type="button" class="mini-skip" id="miniNext" aria-label="下一首" data-icon="chevronRight"></button>
+    <button type="button" class="mini-order" id="miniOrder" aria-label="切换播放顺序" title="播放顺序">顺序</button>
+    <button type="button" class="mini-skip" id="miniList" aria-label="打开歌单" data-icon="list"></button>
+    <button type="button" class="mini-close" id="miniMute" aria-label="暂停背景音乐" data-icon="volume"></button>
+  </div>
+  <div class="mini-playlist" id="miniPlaylist" hidden></div>
+
+  <div id="toastRoot" class="toast-root" aria-live="polite" aria-atomic="false"></div>
+  <div id="modalRoot"></div>
+
+  <script>
+    // 旧端口迁到新版：当前运行中的旧服务没有 gradingStabilityVersion，会停留在旧接口。
+    // 新服务（5174）会返回该字段，因此正常使用时此脚本不会做任何跳转。
+    (function () {
+      if (location.protocol !== 'http:' && location.protocol !== 'https:') return;
+      fetch('./api/health', { cache: 'no-store' })
+        .then(function (response) { return response.json(); })
+        .then(function (health) {
+          if (!health || health.ok !== true || health.gradingStabilityVersion) return;
+          var nextPort = 5174;
+          if (Number(location.port) === nextPort) return;
+          location.replace(
+            location.protocol + '//' + location.hostname + ':' + nextPort +
+              location.pathname + location.search + location.hash,
+          );
+        })
+        .catch(function () {});
+    })();
+  </script>
+  <script type="module" src="./assets/js/app.js"></script>
+</body>
+</html>
